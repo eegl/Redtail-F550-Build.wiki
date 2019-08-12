@@ -24,7 +24,7 @@ The flight controller goes into the middle, between the 2 plates, along with mos
 1. Print the base plate - [F550PlateTestUpper v24 WingOrig1.stl](https://github.com/eegl/Redtail-F550-Build/blob/master/assets/models/F550PlateTestUpper%20v24%20WingOrig1.stl)
 2. (optional) Print the [Arcs](https://github.com/eegl/Redtail-F550-Build/blob/master/assets/models/F550PlateTestUpper%20v25%20Arc1.stl) - you'll need 6 of them
 3. (optional) Print [GPS holder](https://github.com/eegl/Redtail-F550-Build/blob/master/assets/models/F550PlateTestUpper%20v25%20GPSHolder.stl)
-4. (optional) Assemble the rollcage from these - you'll need various M2.5 and M3 screws (TODO: list the exact length / type of screws needed)
+4. (optional) Assemble the rollcage from these - you'll need various M2.5 and M3 bolts and nuts (TODO: list the exact length / type of screws needed)
 5. Mount the J120 + Jetson on the 3d printed base plate
 6. Mount the above on the F550 upper plate - this includes unscrewing the wings (if you already have the kit assembled) and then screwing back the plate + Jetson with slightly longer screws. ([F550 Wing Support v2.stl](https://github.com/eegl/Redtail-F550-Build/blob/master/assets/models/F550%20Wing%20Support%20v2.stl) can provide support for the wings while they're not fixed to the upper plate)
 7. (optional) Print the [battery holder](https://github.com/eegl/Redtail-F550-Build/blob/master/assets/models/F550BatteryHolder%20v11.stl) and attach it below the bottom plate (in a similar manner like above)
