@@ -2,6 +2,8 @@
 
 ![](https://raw.githubusercontent.com/eegl/Redtail-F550-Build/master/assets/images/f550-jetson-tx2.jpeg)
 
+Building the Nvidia Jetson Redtail drone on the F550 platform.
+
 ## Components
 
 Getting all the parts to build the Redtail drone was a bit tricky, especially in Europe.
