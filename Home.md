@@ -18,5 +18,13 @@ This includes three 3D printed components:
 2. A rollcage around the Jetson - this serves two purposes - providing protection plus distancing the GPS. 
 3. Plate for mounting the battery on the lower plate of the F550
 
-The flight controller goes into the middle, between the 2 plates, along with most of the wiring.
+The flight controller goes into the middle, between the 2 plates, along with most of the wiring. Battery goes below the bottom plate - you can use the included battery fasteners from the ARF kit.
 
+### Printing & assembly instructions
+1. Print the base plate - F550PlateTestUpper v24 WingOrig1.stl
+2. (optional) Print the Arcs - you'll need 6 of them
+3. (optional) Print GPS holder
+4. (optional) Assemble the rollcage from these - you'll need various M2.5 and M3 screws (TODO: list the exact length / type of screws needed)
+5. Mount the J120 + Jetson on the 3d printed base plate
+6. Mount the above on the F550 upper plate - this includes unscrewing the wings (if you already have the kit assembled) and then screwing back the plate + Jetson with slightly longer screws. (F550 Wing Support v2.stl can provide support for the wings while they're not fixed to the upper plate)
+7. (optional) Print the battery holder and attach it below the bottom plate (in a similar manner like above)
