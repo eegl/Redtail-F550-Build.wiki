@@ -22,8 +22,6 @@ This includes three 3D printed components:
 
 The flight controller goes into the middle, between the 2 plates, along with most of the wiring. Battery goes below the bottom plate - you can use the included battery fasteners from the ARF kit.
 
-![](https://raw.githubusercontent.com/eegl/Redtail-F550-Build/master/assets/images/jetson-mount-render.png)
-
 ### Printing & assembly instructions
 1. Print the base plate - [F550PlateTestUpper v24 WingOrig1.stl](https://github.com/eegl/Redtail-F550-Build/blob/master/assets/models/F550PlateTestUpper%20v24%20WingOrig1.stl)
 2. (optional) Print the [Arcs](https://github.com/eegl/Redtail-F550-Build/blob/master/assets/models/F550PlateTestUpper%20v25%20Arc1.stl) - you'll need 6 of them
@@ -32,3 +30,5 @@ The flight controller goes into the middle, between the 2 plates, along with mos
 5. Mount the J120 + Jetson on the 3d printed base plate
 6. Mount the above on the F550 upper plate - this includes unscrewing the wings (if you already have the kit assembled) and then screwing back the plate + Jetson with slightly longer screws. ([F550 Wing Support v2.stl](https://github.com/eegl/Redtail-F550-Build/blob/master/assets/models/F550%20Wing%20Support%20v2.stl) can provide support for the wings while they're not fixed to the upper plate)
 7. (optional) Print the [battery holder](https://github.com/eegl/Redtail-F550-Build/blob/master/assets/models/F550BatteryHolder%20v11.stl) and attach it below the bottom plate (in a similar manner like above)
+
+![](https://raw.githubusercontent.com/eegl/Redtail-F550-Build/master/assets/images/jetson-mount-render.png)
