@@ -10,7 +10,7 @@ I've sourced the following the components:
 * Flight controller and accessories: these are available from Holybro. Getting all the stuff that's in the Redtail wiki is tricky though, since they use the [Pixfalcon](https://shop.holybro.com/pixfalcon_p1021.html) controller and the accessories from [Pixhawk Mini](https://shop.holybro.com/pixhawk-mini_p1078.html). They are shipping from China. The Pixhawk mini in itself is not really suitable for this project. I had to modify the source code of PX4 and compile it to make it work. As an alternative, with all the experience I got through making this work, I'd rather buy a [Pixhawk Cube](https://drones.altigator.com/the-cube-here-2-combo-black-standard-carrier-board-p-42440.html?zenid=tj0re4nr8le73glr6vg9dne101).
 * I got [this](https://drones.altigator.com/4500mah-4s-lipo-35c-p-41537.html?zenid=tj0re4nr8le73glr6vg9dne101) 4500mAh - 4S LiPo - 35C battery. They also sell good quality chargers.
 * I added [this](https://hobbyking.com/en_us/turnigy-multistar-twin-output-5-10-amp-6-50v-sbec-for-lipoly.html) SBEC for safety. It is not in the Redtail build wiki, but it's safer to use this to power the Jetson TX2, instead of connecting it directly to the batteries.
-* Bunch of screws, fastensers, tools, cables, connectors. I don't have a list for this, there are plenty of these on Hobbyking. I needed to extend the GPS cable.
+* Bunch of screws, bolt, nuts, fastensers, tools, cables, connectors. I don't have a list for this, there are plenty of these on Hobbyking. I needed to extend the GPS cable, there are precrimped wires for that too, it's quite easier then crimping for JST SH/GH connectors.
 
 ## Mounting Jetson TX2 + J120 on the F550 build
 This includes three 3D printed components:
