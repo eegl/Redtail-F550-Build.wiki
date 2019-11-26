@@ -32,3 +32,5 @@ The flight controller goes into the middle, between the 2 plates, along with mos
 7. (optional) Print the [battery holder](https://github.com/eegl/Redtail-F550-Build/blob/master/assets/models/F550BatteryHolder%20v11.stl) and attach it below the bottom plate (in a similar manner like above)
 
 ![](https://raw.githubusercontent.com/eegl/Redtail-F550-Build/master/assets/images/jetson-mount-render.png)
+
+![](https://raw.githubusercontent.com/eegl/Redtail-F550-Build/master/assets/images/f550-top.jpg)
